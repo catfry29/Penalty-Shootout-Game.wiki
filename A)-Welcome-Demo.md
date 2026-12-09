@@ -1,5 +1,4 @@
 # Welcome Demo
-**Status: work in progress**
 
 ## Introduction
 For our ECE 287 final project, we decided to make a soccer penalty shootout game using Verilog and the DE1-SoC FPGA board. We wanted to do something a little different that would let us use what we learned in class while also making something fun to play.
