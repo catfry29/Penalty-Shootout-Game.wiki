@@ -19,5 +19,4 @@
 - [ ] Add the system block diagram
 - [ ] Explain the game state machine
 - [ ] Describe how the modules connect
-- [ ] Cara and Michael review this page
   
