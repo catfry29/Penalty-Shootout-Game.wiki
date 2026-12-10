@@ -46,6 +46,8 @@ We would have worked on improving the consistency of the game on the FPGA, as so
 
 Another thing that we would like to implement is adding clearer instructions on how to play the game on the screen so that a person who is playing for the first time knows what buttons to press and which switches to turn on.
 
+In a few of the files of code, you may also see that there was code to determine and account for if the player shot the ball and missed. However, if you take a look at the video demonstration, you'll see that it is impossible to miss. You pick the direction and shoot the ball, and you either score a point or the goalkeeper saves it. We didn't quite have time to change or remove this code as we started working somewhat later in the semester. It may have been interesting to change the game's aiming mechanics in a way that you had to be sure you were actually aiming in the direction of the net. This would definitely add a bit more of a challenge to the game, however we still think our game has a challenge to it with the increasing difficulties and still having to time your shot based on the goalkeeper's movement.
+
 ## What We Learned
 
 Through this project, we have been able to learn about the collaboration between Verilog modules, state machine, counter, and graphic design in order to develop a game.
