@@ -1,4 +1,3 @@
-
 # Pictures and Video
 
 **Status: Work in Progress**
@@ -21,7 +20,7 @@
 
 ## YouTube Gameplay Demonstration
 
-[Add the YouTube video link and a short explanation of what the video demonstrates.]
+https://youtu.be/kwh75boU5cc?si=gPZN1wRx0xnfByqs
 
 ## Work Still Needed
 
