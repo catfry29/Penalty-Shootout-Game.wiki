@@ -10,4 +10,4 @@ A big part of this project was getting the game logic and graphics to work toget
 ## Game Demonstration
 Our demonstration shows the game running on the FPGA board, including how to start the game, choose a shot, and watch the result on the monitor.
 
-[Add a YouTube Video link here.]
+https://youtu.be/kwh75boU5cc?si=qDz15LC0utFKobwU
