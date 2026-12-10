@@ -6,11 +6,11 @@
 
 ## Soccer Game on VGA Monitor
 
-[Add a photograph of our soccer game running on the VGA monitor.]
+<img width="1024" height="769" alt="fp2" src="https://github.com/user-attachments/assets/bc5ff760-dd4e-435e-89ab-ffc772ec2f29" />
 
 ## Gameplay Screenshots
 
-[Add screenshots showing the soccer field, goalkeeper, ball, and scoreboard.]
+<img width="1024" height="769" alt="fp1" src="https://github.com/user-attachments/assets/5cafa7b4-19f4-4cb6-ba58-89584a2a1d6d" />
 
 ## Quartus Compilation Screenshot
 
@@ -21,10 +21,5 @@
 https://youtu.be/kwh75boU5cc?si=gPZN1wRx0xnfByqs
 
 ## Work Still Needed
-
-- [ ] Add VGA monitor photograph
-- [ ] Add gameplay screenshots
 - [ ] Add Quartus compilation screenshot
-- [ ] Record and upload the gameplay video
-- [ ] Add YouTube demonstration link
   
