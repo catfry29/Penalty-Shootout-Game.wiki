@@ -1,37 +1,29 @@
-
 # Results and Testing
 
-**Status: Work in Progress**
+## Testing of Our Project
 
-## Testing Overview
+Our code was compiled using Quartus Prime Lite 23.1 and we used the DE1-SoC FPGA board from our university lab to test our game.
 
-[Explain how we tested our project using Quartus Prime, the DE1-SoC FPGA board, and the VGA monitor.]
+Cara and I shared access to our project folder, so one of us could visit the lab and modify our code and test it.
 
-## Quartus Compilation Results
+## Quartus Compilation
 
-[Describe the compilation results and add a screenshot showing the compiler summary.]
+Our project compiled successfully without any errors. However, the compilation process took much time, particularly when we needed to make some changes and compile everything once again.
 
-## FPGA Hardware Testing
+Sometimes our code compiled successfully, but we could see problems during the testing of our game on the FPGA board. The timing report also indicated some unmet requirements.
 
-[Explain what happened when we programmed the FPGA and tested the game.]
+## VGA Displaying and Gameplay Testing
 
-## VGA Display Results
+We managed to display our penalty shootout game on the VGA screen including the goal, goalkeeper, player, ball, and Blue/Red team scoreboard.
 
-[Describe the soccer field, goalposts, goalkeeper, penalty taker, and Blue/Red scoreboard.]
+We tested shooting, moving the ball, goalkeeper, and score keeping. We faced several difficulties regarding the direction of the shot and graphics, so we needed to make further modifications and testing of our code.
 
-## Gameplay Testing
+## Summary of Results
 
-[Explain the results of testing the shooting controls, ball movement, scoring, and game states.]
+In this project, we learned that good compilation does not necessarily mean everything will run smoothly on the FPGA. Lab tests allowed us to identify any issues and learn how the various modules functioned together.
 
-## Known Issues and Limitations
+Despite all the trouble with debugging, seeing our game running on the VGA screen made the effort worthwhile.
 
-[Describe any features that still need improvement, including shooting direction or animation if they remain unresolved.]
+## Testing Evidence
 
-## Work Still Needed
-
-- [ ] Add the Quartus compilation screenshot
-- [ ] Describe our actual hardware test results
-- [ ] Add a photo of the game running on the VGA monitor
-- [ ] Document gameplay features that passed and failed
-- [ ] Describe remaining limitations honestly
-  
+The screenshot from our compilation, the pictures of our FPGA, and the demonstration of our game can be found on the Pictures and Video page.
