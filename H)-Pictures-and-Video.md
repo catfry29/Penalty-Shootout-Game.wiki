@@ -4,7 +4,7 @@
 
 ## DE1-SoC FPGA Board
 
-[Add a photograph of our DE1-SoC FPGA board and hardware setup.]
+<img width="1024" height="769" alt="1F923CF9-99DA-4EBA-BDAF-650ABA649442" src="https://github.com/user-attachments/assets/48fbc4d6-d859-4a1b-a1dd-a55742ff4154" />
 
 ## Soccer Game on VGA Monitor
 
