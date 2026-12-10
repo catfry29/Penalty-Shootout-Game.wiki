@@ -1,28 +1,27 @@
-
 # References
 
-**Status: Work in Progress**
+## Project Source Code
 
-## FPGA and Verilog Documentation
+The Verilog and project source code can be found on our GitHub repository:
 
-[Add links to any FPGA board manuals, Verilog documentation, and Quartus resources we used.]
+[Soccer Penalty Shootout Game – GitHub](https://github.com/catfry29/Penalty-Shootout-Game)
 
-## Tutorials and Learning Resources
+## VGA Starter Code
 
-[Add links to tutorials, websites, or videos that helped us understand the project.]
+We utilized the `VGA_ON_DE1_SOC_2024` example project provided as an example for ECE 287 in order to gain understanding of the VGA display timing and framebuffer.
 
-## Code and Design References
+The original README mentions Peter and says that the example projects have been tested in the lab on October 31, 2024.
 
-[List any code, graphics, or design ideas borrowed or adapted from other sources. Include links and explain what we used.]
+## ChatGPT
 
-## Project Repository
+We used [ChatGPT by OpenAI](https://chatgpt.com/) to better understand some aspects of the project, create and debug Verilog code.
 
-[Add a link to our project's GitHub repository.]
+It was useful during debugging of the game logic issues, modules interconnections, and VGA display problems. We went over the suggestions proposed, made necessary changes, and tested our project using Quartus and FPGA board in the lab.
 
-## Work Still Needed
+## Additional Code References
 
-- [ ] List the FPGA and Verilog documentation we used
-- [ ] Add relevant tutorial links
-- [ ] Cite any borrowed or adapted code
-- [ ] Credit any external graphics or design resources
-- [ ] Add our GitHub repository link  
+In addition, the comments in our VGA code refer to the following resources:
+
+- [Project F – FPGA Graphics](https://projectf.io/posts/fpga-graphics/)
+- [Verilog Game Engine with PowerPoint Designer](https://github.com/alecamaracm/Verilog-Game-Engine-with-PowerPoint-designer/wiki)
+- [VGA and Video Timings – Time to Explore](https://timetoexplore.net/blog/video-timings-vga-720p-1080p)
